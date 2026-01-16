@@ -1,0 +1,501 @@
+review_id,product_id,review_date,rating,review_text
+R00001,P0068,2024-11-02,5,Item arrived damaged.
+R00002,P0055,2025-08-14,3,Good value for money.
+R00003,P0075,2025-05-24,1,"Average quality, could be better."
+R00004,P0056,2025-01-31,3,Item arrived damaged.
+R00005,P0017,2025-03-27,4,Item arrived damaged.
+R00006,P0038,2025-09-05,2,Not satisfied with the purchase.
+R00007,P0024,2025-09-22,4,Not satisfied with the purchase.
+R00008,P0069,2025-09-05,4,Exceeded my expectations!
+R00009,P0098,2024-11-25,5,"Poor quality, do not buy."
+R00010,P0070,2025-05-18,2,Exceeded my expectations!
+R00011,P0086,2024-12-26,4,Fast delivery and works perfectly.
+R00012,P0011,2025-08-04,4,Good value for money.
+R00013,P0016,2024-12-25,2,Fast delivery and works perfectly.
+R00014,P0097,2025-02-22,2,Would buy again.
+R00015,P0073,2025-09-15,4,Fast delivery and works perfectly.
+R00016,P0059,2025-06-20,2,"Excellent product, highly recommend!"
+R00017,P0070,2025-04-30,4,Fast delivery and works perfectly.
+R00018,P0080,2024-11-11,4,Exceeded my expectations!
+R00019,P0093,2025-04-18,5,"Average quality, could be better."
+R00020,P0003,2025-08-05,1,"Average quality, could be better."
+R00021,P0020,2024-12-24,4,Not satisfied with the purchase.
+R00022,P0059,2025-04-22,3,Good value for money.
+R00023,P0036,2025-08-14,1,Good value for money.
+R00024,P0019,2025-01-15,1,"Excellent product, highly recommend!"
+R00025,P0090,2025-01-13,1,Exceeded my expectations!
+R00026,P0067,2024-11-03,5,Not satisfied with the purchase.
+R00027,P0019,2025-07-28,4,Would buy again.
+R00028,P0020,2024-12-24,5,Good value for money.
+R00029,P0096,2025-05-25,4,"Average quality, could be better."
+R00030,P0071,2025-06-08,5,Fast delivery and works perfectly.
+R00031,P0052,2024-12-23,5,Fast delivery and works perfectly.
+R00032,P0033,2024-12-25,3,Not satisfied with the purchase.
+R00033,P0040,2024-11-05,5,Exceeded my expectations!
+R00034,P0039,2024-11-16,2,Exceeded my expectations!
+R00035,P0082,2025-03-27,3,"Poor quality, do not buy."
+R00036,P0001,2025-08-04,5,Customer service was helpful.
+R00037,P0011,2025-09-18,1,Good value for money.
+R00038,P0092,2025-09-26,2,Exceeded my expectations!
+R00039,P0057,2025-09-09,2,"Average quality, could be better."
+R00040,P0089,2025-07-20,2,Not satisfied with the purchase.
+R00041,P0050,2025-05-27,3,Would buy again.
+R00042,P0023,2025-03-13,5,"Poor quality, do not buy."
+R00043,P0031,2025-05-29,5,Item arrived damaged.
+R00044,P0094,2025-02-24,1,"Excellent product, highly recommend!"
+R00045,P0042,2025-10-02,1,Would buy again.
+R00046,P0099,2025-08-03,2,Item arrived damaged.
+R00047,P0007,2025-10-02,1,Fast delivery and works perfectly.
+R00048,P0016,2025-09-18,3,"Excellent product, highly recommend!"
+R00049,P0090,2025-08-19,5,Good value for money.
+R00050,P0060,2025-07-10,2,"Average quality, could be better."
+R00051,P0002,2024-10-26,1,"Excellent product, highly recommend!"
+R00052,P0001,2025-05-25,3,Customer service was helpful.
+R00053,P0048,2025-01-02,3,Item arrived damaged.
+R00054,P0012,2025-01-26,1,Good value for money.
+R00055,P0069,2024-12-15,5,Customer service was helpful.
+R00056,P0037,2025-05-09,1,Fast delivery and works perfectly.
+R00057,P0032,2025-09-22,2,Customer service was helpful.
+R00058,P0009,2025-08-17,1,"Poor quality, do not buy."
+R00059,P0099,2024-11-21,3,"Poor quality, do not buy."
+R00060,P0019,2024-11-21,1,Not satisfied with the purchase.
+R00061,P0048,2025-09-13,5,Would buy again.
+R00062,P0080,2025-06-20,4,Would buy again.
+R00063,P0003,2025-09-16,1,Good value for money.
+R00064,P0020,2024-10-26,5,Fast delivery and works perfectly.
+R00065,P0024,2025-07-06,5,Exceeded my expectations!
+R00066,P0054,2024-11-07,3,"Poor quality, do not buy."
+R00067,P0033,2025-01-02,5,Good value for money.
+R00068,P0024,2025-06-19,5,Exceeded my expectations!
+R00069,P0075,2024-12-03,5,Would buy again.
+R00070,P0072,2025-06-30,5,Not satisfied with the purchase.
+R00071,P0036,2025-08-18,2,Customer service was helpful.
+R00072,P0038,2025-06-17,2,"Poor quality, do not buy."
+R00073,P0084,2024-10-31,3,Good value for money.
+R00074,P0099,2025-05-31,1,"Excellent product, highly recommend!"
+R00075,P0089,2025-05-11,5,Exceeded my expectations!
+R00076,P0099,2025-01-06,1,Customer service was helpful.
+R00077,P0025,2024-10-13,1,"Poor quality, do not buy."
+R00078,P0093,2024-12-25,3,Would buy again.
+R00079,P0018,2024-11-03,5,Fast delivery and works perfectly.
+R00080,P0082,2025-10-09,5,Exceeded my expectations!
+R00081,P0066,2025-01-05,4,Would buy again.
+R00082,P0054,2025-06-09,1,"Poor quality, do not buy."
+R00083,P0035,2025-06-18,1,Exceeded my expectations!
+R00084,P0080,2025-06-30,2,Customer service was helpful.
+R00085,P0061,2025-09-19,4,"Poor quality, do not buy."
+R00086,P0041,2025-08-29,2,Item arrived damaged.
+R00087,P0100,2024-12-16,2,Good value for money.
+R00088,P0033,2025-09-08,2,Customer service was helpful.
+R00089,P0068,2024-11-26,3,Exceeded my expectations!
+R00090,P0033,2025-04-27,3,Fast delivery and works perfectly.
+R00091,P0014,2025-09-20,2,Would buy again.
+R00092,P0021,2024-12-03,4,"Excellent product, highly recommend!"
+R00093,P0048,2025-10-01,1,Would buy again.
+R00094,P0020,2025-07-02,4,Exceeded my expectations!
+R00095,P0008,2025-06-14,5,Would buy again.
+R00096,P0007,2024-12-13,3,Good value for money.
+R00097,P0067,2025-05-27,1,"Poor quality, do not buy."
+R00098,P0017,2025-05-14,1,"Excellent product, highly recommend!"
+R00099,P0033,2025-06-23,5,"Average quality, could be better."
+R00100,P0048,2025-08-29,5,Exceeded my expectations!
+R00101,P0076,2025-03-06,2,Not satisfied with the purchase.
+R00102,P0059,2024-11-21,3,"Average quality, could be better."
+R00103,P0086,2024-11-14,3,Would buy again.
+R00104,P0022,2025-08-04,4,Exceeded my expectations!
+R00105,P0030,2025-09-12,2,Item arrived damaged.
+R00106,P0038,2024-10-24,2,Not satisfied with the purchase.
+R00107,P0051,2025-02-18,2,"Excellent product, highly recommend!"
+R00108,P0054,2025-08-19,2,Fast delivery and works perfectly.
+R00109,P0008,2025-09-29,3,Item arrived damaged.
+R00110,P0027,2025-03-06,3,"Average quality, could be better."
+R00111,P0027,2025-10-06,2,"Poor quality, do not buy."
+R00112,P0098,2025-03-18,4,Good value for money.
+R00113,P0021,2025-03-14,1,Fast delivery and works perfectly.
+R00114,P0030,2025-02-10,1,Item arrived damaged.
+R00115,P0097,2025-03-16,4,"Poor quality, do not buy."
+R00116,P0028,2025-07-01,2,"Poor quality, do not buy."
+R00117,P0064,2025-02-01,3,Exceeded my expectations!
+R00118,P0097,2025-02-22,1,Item arrived damaged.
+R00119,P0069,2025-10-06,5,"Excellent product, highly recommend!"
+R00120,P0061,2025-05-20,5,Would buy again.
+R00121,P0048,2025-02-01,4,Not satisfied with the purchase.
+R00122,P0019,2024-12-30,2,Not satisfied with the purchase.
+R00123,P0004,2025-09-18,1,"Average quality, could be better."
+R00124,P0035,2025-07-10,2,"Average quality, could be better."
+R00125,P0064,2024-11-17,1,Not satisfied with the purchase.
+R00126,P0049,2025-09-24,4,"Excellent product, highly recommend!"
+R00127,P0017,2025-05-05,4,Good value for money.
+R00128,P0044,2025-02-13,5,Customer service was helpful.
+R00129,P0092,2025-02-04,2,Would buy again.
+R00130,P0030,2025-08-02,5,Good value for money.
+R00131,P0093,2025-09-30,2,Exceeded my expectations!
+R00132,P0046,2025-03-22,5,Customer service was helpful.
+R00133,P0006,2024-12-30,3,Customer service was helpful.
+R00134,P0099,2025-09-05,3,Item arrived damaged.
+R00135,P0037,2025-04-18,3,"Excellent product, highly recommend!"
+R00136,P0024,2025-06-19,3,"Excellent product, highly recommend!"
+R00137,P0093,2025-01-19,1,Customer service was helpful.
+R00138,P0046,2025-03-22,3,Item arrived damaged.
+R00139,P0053,2025-04-23,4,Would buy again.
+R00140,P0095,2025-06-02,4,Customer service was helpful.
+R00141,P0099,2024-12-10,1,Fast delivery and works perfectly.
+R00142,P0060,2025-05-31,3,"Average quality, could be better."
+R00143,P0097,2025-07-04,3,"Average quality, could be better."
+R00144,P0063,2025-08-18,3,Good value for money.
+R00145,P0085,2025-05-10,5,Exceeded my expectations!
+R00146,P0032,2025-01-14,2,"Average quality, could be better."
+R00147,P0087,2025-09-21,5,"Poor quality, do not buy."
+R00148,P0033,2025-01-12,2,Good value for money.
+R00149,P0067,2025-10-04,3,"Average quality, could be better."
+R00150,P0018,2025-09-21,3,Exceeded my expectations!
+R00151,P0025,2025-08-02,5,"Excellent product, highly recommend!"
+R00152,P0095,2025-01-07,5,"Excellent product, highly recommend!"
+R00153,P0054,2025-05-26,2,Would buy again.
+R00154,P0058,2025-07-05,4,Customer service was helpful.
+R00155,P0067,2025-03-17,2,Fast delivery and works perfectly.
+R00156,P0046,2024-10-28,5,"Excellent product, highly recommend!"
+R00157,P0024,2024-11-10,5,Item arrived damaged.
+R00158,P0032,2025-02-26,1,"Average quality, could be better."
+R00159,P0047,2025-08-26,5,Item arrived damaged.
+R00160,P0086,2025-07-24,1,Exceeded my expectations!
+R00161,P0023,2025-03-07,4,"Excellent product, highly recommend!"
+R00162,P0066,2024-12-09,2,Fast delivery and works perfectly.
+R00163,P0027,2025-06-26,2,Exceeded my expectations!
+R00164,P0002,2025-03-20,1,"Poor quality, do not buy."
+R00165,P0090,2025-03-03,2,"Poor quality, do not buy."
+R00166,P0017,2024-12-23,5,Item arrived damaged.
+R00167,P0033,2025-05-30,3,Customer service was helpful.
+R00168,P0009,2024-12-21,1,Good value for money.
+R00169,P0043,2024-10-15,2,Customer service was helpful.
+R00170,P0048,2025-05-03,1,Would buy again.
+R00171,P0039,2025-02-24,1,Customer service was helpful.
+R00172,P0093,2025-07-27,3,Would buy again.
+R00173,P0042,2025-05-09,5,Would buy again.
+R00174,P0026,2025-04-16,1,Fast delivery and works perfectly.
+R00175,P0099,2025-06-07,2,"Excellent product, highly recommend!"
+R00176,P0050,2024-12-01,4,Fast delivery and works perfectly.
+R00177,P0025,2025-06-28,1,Would buy again.
+R00178,P0024,2025-01-11,1,Exceeded my expectations!
+R00179,P0013,2025-01-06,3,"Poor quality, do not buy."
+R00180,P0060,2025-05-03,5,Would buy again.
+R00181,P0007,2025-03-29,4,Fast delivery and works perfectly.
+R00182,P0057,2024-11-01,2,Exceeded my expectations!
+R00183,P0036,2025-02-28,4,Fast delivery and works perfectly.
+R00184,P0045,2025-04-22,2,Customer service was helpful.
+R00185,P0020,2025-10-01,5,"Average quality, could be better."
+R00186,P0065,2025-05-19,2,Item arrived damaged.
+R00187,P0008,2024-12-26,3,Good value for money.
+R00188,P0016,2025-02-06,3,Fast delivery and works perfectly.
+R00189,P0014,2025-06-15,3,Good value for money.
+R00190,P0076,2025-06-12,3,Not satisfied with the purchase.
+R00191,P0087,2025-02-25,4,Fast delivery and works perfectly.
+R00192,P0015,2025-01-14,5,"Average quality, could be better."
+R00193,P0092,2025-08-07,2,Good value for money.
+R00194,P0098,2025-01-17,2,Would buy again.
+R00195,P0066,2024-10-21,3,Fast delivery and works perfectly.
+R00196,P0032,2025-03-21,3,"Excellent product, highly recommend!"
+R00197,P0087,2025-05-14,1,Item arrived damaged.
+R00198,P0063,2025-03-03,5,"Average quality, could be better."
+R00199,P0086,2025-06-07,4,Good value for money.
+R00200,P0051,2025-01-25,2,"Average quality, could be better."
+R00201,P0025,2025-07-12,1,Exceeded my expectations!
+R00202,P0058,2025-05-18,1,Item arrived damaged.
+R00203,P0063,2025-07-29,2,Would buy again.
+R00204,P0062,2024-12-06,4,Fast delivery and works perfectly.
+R00205,P0022,2024-12-27,1,Fast delivery and works perfectly.
+R00206,P0058,2025-06-14,1,Fast delivery and works perfectly.
+R00207,P0058,2025-09-28,5,Item arrived damaged.
+R00208,P0086,2025-06-25,4,"Excellent product, highly recommend!"
+R00209,P0049,2025-07-22,1,Not satisfied with the purchase.
+R00210,P0052,2024-11-14,4,"Poor quality, do not buy."
+R00211,P0042,2025-07-20,2,Customer service was helpful.
+R00212,P0070,2025-02-24,3,Good value for money.
+R00213,P0015,2025-08-17,1,"Excellent product, highly recommend!"
+R00214,P0054,2025-10-09,5,Would buy again.
+R00215,P0060,2025-05-10,2,Good value for money.
+R00216,P0097,2025-09-07,4,Fast delivery and works perfectly.
+R00217,P0008,2025-01-16,2,"Average quality, could be better."
+R00218,P0053,2025-01-20,1,Would buy again.
+R00219,P0060,2025-02-28,4,Good value for money.
+R00220,P0005,2024-11-23,3,Fast delivery and works perfectly.
+R00221,P0068,2024-10-24,2,Good value for money.
+R00222,P0006,2024-10-13,1,"Average quality, could be better."
+R00223,P0096,2025-04-03,5,Fast delivery and works perfectly.
+R00224,P0094,2025-08-20,4,Not satisfied with the purchase.
+R00225,P0047,2025-05-27,2,"Excellent product, highly recommend!"
+R00226,P0099,2024-10-18,2,Exceeded my expectations!
+R00227,P0055,2025-03-01,3,Customer service was helpful.
+R00228,P0040,2024-11-06,3,Item arrived damaged.
+R00229,P0052,2024-11-08,5,Customer service was helpful.
+R00230,P0016,2024-11-09,5,Would buy again.
+R00231,P0013,2025-06-06,1,Customer service was helpful.
+R00232,P0030,2025-09-22,1,Fast delivery and works perfectly.
+R00233,P0019,2025-08-17,5,Not satisfied with the purchase.
+R00234,P0017,2025-06-20,5,Exceeded my expectations!
+R00235,P0063,2025-03-19,4,"Excellent product, highly recommend!"
+R00236,P0019,2025-08-14,3,"Excellent product, highly recommend!"
+R00237,P0092,2025-08-02,1,"Average quality, could be better."
+R00238,P0058,2025-08-17,3,Item arrived damaged.
+R00239,P0055,2025-08-01,3,Good value for money.
+R00240,P0090,2025-08-27,5,Not satisfied with the purchase.
+R00241,P0090,2024-11-23,4,Good value for money.
+R00242,P0062,2024-10-24,2,Exceeded my expectations!
+R00243,P0023,2024-12-25,4,Customer service was helpful.
+R00244,P0009,2025-06-25,4,"Excellent product, highly recommend!"
+R00245,P0012,2024-11-21,3,Exceeded my expectations!
+R00246,P0001,2025-02-27,4,Customer service was helpful.
+R00247,P0058,2025-08-09,1,"Excellent product, highly recommend!"
+R00248,P0001,2024-11-25,3,Customer service was helpful.
+R00249,P0034,2025-05-13,1,Item arrived damaged.
+R00250,P0096,2025-02-23,2,Not satisfied with the purchase.
+R00251,P0048,2025-02-19,3,Would buy again.
+R00252,P0089,2025-08-07,2,Exceeded my expectations!
+R00253,P0001,2025-05-12,3,Exceeded my expectations!
+R00254,P0016,2025-05-12,5,"Poor quality, do not buy."
+R00255,P0061,2025-09-14,4,Fast delivery and works perfectly.
+R00256,P0064,2024-11-04,5,Item arrived damaged.
+R00257,P0063,2024-12-19,2,Item arrived damaged.
+R00258,P0069,2025-09-19,4,Good value for money.
+R00259,P0022,2025-02-07,3,Customer service was helpful.
+R00260,P0093,2025-01-12,4,Fast delivery and works perfectly.
+R00261,P0067,2025-02-10,1,Not satisfied with the purchase.
+R00262,P0076,2024-11-16,4,Not satisfied with the purchase.
+R00263,P0026,2025-05-01,1,Item arrived damaged.
+R00264,P0016,2025-04-21,4,Not satisfied with the purchase.
+R00265,P0051,2025-05-06,1,"Poor quality, do not buy."
+R00266,P0086,2025-03-28,2,Exceeded my expectations!
+R00267,P0057,2024-12-13,5,"Average quality, could be better."
+R00268,P0029,2025-06-13,3,Would buy again.
+R00269,P0078,2025-04-27,4,Good value for money.
+R00270,P0092,2024-11-21,5,Customer service was helpful.
+R00271,P0069,2025-02-09,3,Would buy again.
+R00272,P0047,2025-08-28,3,Customer service was helpful.
+R00273,P0094,2025-09-20,1,"Excellent product, highly recommend!"
+R00274,P0062,2025-05-11,2,Would buy again.
+R00275,P0069,2025-07-20,2,"Average quality, could be better."
+R00276,P0076,2025-01-22,5,Item arrived damaged.
+R00277,P0016,2025-09-03,2,"Poor quality, do not buy."
+R00278,P0090,2024-12-18,4,Exceeded my expectations!
+R00279,P0090,2024-11-19,2,Exceeded my expectations!
+R00280,P0048,2025-03-04,5,"Poor quality, do not buy."
+R00281,P0085,2025-06-18,2,Fast delivery and works perfectly.
+R00282,P0039,2024-11-20,4,"Excellent product, highly recommend!"
+R00283,P0100,2024-12-15,1,Customer service was helpful.
+R00284,P0033,2025-09-15,5,"Average quality, could be better."
+R00285,P0094,2025-04-29,1,Not satisfied with the purchase.
+R00286,P0023,2024-12-06,1,Would buy again.
+R00287,P0010,2025-03-28,1,"Excellent product, highly recommend!"
+R00288,P0069,2025-03-23,3,Would buy again.
+R00289,P0100,2025-01-24,3,"Average quality, could be better."
+R00290,P0034,2025-04-12,1,Good value for money.
+R00291,P0052,2024-11-27,5,Good value for money.
+R00292,P0095,2025-03-14,4,"Excellent product, highly recommend!"
+R00293,P0010,2025-01-23,4,Item arrived damaged.
+R00294,P0019,2025-06-21,2,"Average quality, could be better."
+R00295,P0058,2024-10-27,5,"Average quality, could be better."
+R00296,P0096,2025-09-11,3,"Poor quality, do not buy."
+R00297,P0001,2025-08-28,1,Item arrived damaged.
+R00298,P0069,2025-06-26,2,Customer service was helpful.
+R00299,P0004,2025-04-20,4,Customer service was helpful.
+R00300,P0016,2025-06-11,3,Not satisfied with the purchase.
+R00301,P0024,2025-04-26,3,Exceeded my expectations!
+R00302,P0080,2025-02-05,1,Good value for money.
+R00303,P0002,2025-02-20,4,Customer service was helpful.
+R00304,P0092,2024-12-24,5,Item arrived damaged.
+R00305,P0032,2025-06-08,3,"Average quality, could be better."
+R00306,P0091,2025-06-22,1,Customer service was helpful.
+R00307,P0084,2025-07-26,5,"Average quality, could be better."
+R00308,P0024,2024-12-02,4,Customer service was helpful.
+R00309,P0012,2024-12-01,3,Good value for money.
+R00310,P0050,2025-02-04,5,Would buy again.
+R00311,P0035,2025-05-06,5,Customer service was helpful.
+R00312,P0033,2025-06-29,5,Item arrived damaged.
+R00313,P0033,2025-06-05,3,Customer service was helpful.
+R00314,P0061,2025-06-16,3,Exceeded my expectations!
+R00315,P0051,2025-06-18,2,Good value for money.
+R00316,P0043,2025-07-30,4,Item arrived damaged.
+R00317,P0012,2025-01-26,1,"Poor quality, do not buy."
+R00318,P0067,2025-02-02,5,Item arrived damaged.
+R00319,P0065,2025-01-05,2,Exceeded my expectations!
+R00320,P0033,2024-12-03,1,Would buy again.
+R00321,P0040,2024-12-22,2,Good value for money.
+R00322,P0074,2024-10-22,3,"Poor quality, do not buy."
+R00323,P0043,2025-02-02,5,Exceeded my expectations!
+R00324,P0044,2025-10-10,1,Exceeded my expectations!
+R00325,P0029,2024-12-21,1,"Excellent product, highly recommend!"
+R00326,P0013,2025-04-20,1,Good value for money.
+R00327,P0012,2025-01-16,1,Item arrived damaged.
+R00328,P0095,2024-11-03,1,"Average quality, could be better."
+R00329,P0046,2025-01-16,2,Would buy again.
+R00330,P0002,2024-10-25,5,"Average quality, could be better."
+R00331,P0035,2024-12-15,3,Item arrived damaged.
+R00332,P0087,2024-11-04,3,Item arrived damaged.
+R00333,P0081,2025-02-23,3,Good value for money.
+R00334,P0090,2024-10-21,3,Item arrived damaged.
+R00335,P0008,2025-07-11,2,"Excellent product, highly recommend!"
+R00336,P0093,2025-06-14,4,"Poor quality, do not buy."
+R00337,P0026,2025-06-05,5,Item arrived damaged.
+R00338,P0074,2024-12-12,1,"Average quality, could be better."
+R00339,P0090,2024-11-12,4,Item arrived damaged.
+R00340,P0034,2025-07-03,3,"Excellent product, highly recommend!"
+R00341,P0007,2025-09-27,4,Customer service was helpful.
+R00342,P0068,2025-01-10,5,Customer service was helpful.
+R00343,P0058,2025-06-09,1,Exceeded my expectations!
+R00344,P0075,2025-03-28,1,Would buy again.
+R00345,P0029,2025-09-05,5,Not satisfied with the purchase.
+R00346,P0036,2024-10-29,5,"Poor quality, do not buy."
+R00347,P0089,2024-10-23,3,Fast delivery and works perfectly.
+R00348,P0021,2025-01-10,1,Exceeded my expectations!
+R00349,P0036,2025-09-21,4,Would buy again.
+R00350,P0010,2024-10-10,2,Customer service was helpful.
+R00351,P0073,2025-02-21,2,"Average quality, could be better."
+R00352,P0024,2024-10-22,5,Fast delivery and works perfectly.
+R00353,P0064,2025-08-22,3,Would buy again.
+R00354,P0099,2025-05-23,2,Would buy again.
+R00355,P0049,2025-04-30,1,Exceeded my expectations!
+R00356,P0099,2025-09-05,5,Fast delivery and works perfectly.
+R00357,P0036,2025-09-22,4,Good value for money.
+R00358,P0082,2025-09-30,5,Not satisfied with the purchase.
+R00359,P0096,2025-05-19,4,Good value for money.
+R00360,P0024,2025-04-19,5,Fast delivery and works perfectly.
+R00361,P0023,2025-08-12,5,Good value for money.
+R00362,P0062,2025-07-15,5,"Excellent product, highly recommend!"
+R00363,P0096,2024-12-09,4,Customer service was helpful.
+R00364,P0037,2024-11-22,4,"Excellent product, highly recommend!"
+R00365,P0012,2025-05-27,5,Item arrived damaged.
+R00366,P0055,2025-03-21,2,Good value for money.
+R00367,P0013,2024-11-27,3,Item arrived damaged.
+R00368,P0023,2024-11-06,3,"Average quality, could be better."
+R00369,P0089,2025-10-04,3,"Poor quality, do not buy."
+R00370,P0099,2025-09-02,4,"Average quality, could be better."
+R00371,P0030,2025-04-04,4,Fast delivery and works perfectly.
+R00372,P0017,2025-04-13,2,Would buy again.
+R00373,P0062,2025-03-13,3,Customer service was helpful.
+R00374,P0084,2024-11-26,3,Good value for money.
+R00375,P0089,2024-11-27,5,Exceeded my expectations!
+R00376,P0086,2025-03-01,4,"Poor quality, do not buy."
+R00377,P0013,2025-09-20,3,Not satisfied with the purchase.
+R00378,P0059,2025-01-09,2,Not satisfied with the purchase.
+R00379,P0019,2025-01-09,2,Not satisfied with the purchase.
+R00380,P0049,2025-07-01,3,Good value for money.
+R00381,P0100,2024-10-19,4,Not satisfied with the purchase.
+R00382,P0012,2024-12-22,2,"Excellent product, highly recommend!"
+R00383,P0061,2025-07-17,5,"Poor quality, do not buy."
+R00384,P0019,2024-12-25,2,"Excellent product, highly recommend!"
+R00385,P0076,2025-09-08,1,Would buy again.
+R00386,P0009,2025-09-18,1,"Poor quality, do not buy."
+R00387,P0071,2025-02-13,4,"Excellent product, highly recommend!"
+R00388,P0028,2025-06-20,3,"Poor quality, do not buy."
+R00389,P0078,2025-01-21,4,Would buy again.
+R00390,P0095,2025-05-28,4,Item arrived damaged.
+R00391,P0052,2024-12-22,4,Good value for money.
+R00392,P0083,2025-09-17,4,Good value for money.
+R00393,P0016,2025-07-31,5,Not satisfied with the purchase.
+R00394,P0069,2025-02-19,5,"Average quality, could be better."
+R00395,P0099,2024-12-16,2,Not satisfied with the purchase.
+R00396,P0012,2025-02-22,1,Fast delivery and works perfectly.
+R00397,P0025,2025-03-14,4,"Excellent product, highly recommend!"
+R00398,P0052,2024-12-09,2,"Poor quality, do not buy."
+R00399,P0085,2024-10-27,1,"Average quality, could be better."
+R00400,P0100,2025-02-02,3,Would buy again.
+R00401,P0053,2024-12-08,5,Fast delivery and works perfectly.
+R00402,P0023,2025-03-19,1,Would buy again.
+R00403,P0016,2025-07-26,3,Good value for money.
+R00404,P0057,2024-12-08,1,Good value for money.
+R00405,P0039,2025-08-24,5,Not satisfied with the purchase.
+R00406,P0053,2024-11-26,5,"Excellent product, highly recommend!"
+R00407,P0042,2025-06-29,2,"Average quality, could be better."
+R00408,P0058,2025-01-15,4,Customer service was helpful.
+R00409,P0039,2024-12-19,1,Fast delivery and works perfectly.
+R00410,P0014,2024-11-02,1,Fast delivery and works perfectly.
+R00411,P0095,2025-08-05,3,Not satisfied with the purchase.
+R00412,P0005,2025-06-20,5,Good value for money.
+R00413,P0035,2025-07-23,1,Not satisfied with the purchase.
+R00414,P0087,2025-07-11,5,"Poor quality, do not buy."
+R00415,P0093,2025-02-24,1,"Average quality, could be better."
+R00416,P0075,2025-02-04,2,"Excellent product, highly recommend!"
+R00417,P0018,2025-07-29,4,Item arrived damaged.
+R00418,P0076,2025-09-16,1,Exceeded my expectations!
+R00419,P0009,2025-06-22,5,Exceeded my expectations!
+R00420,P0074,2025-08-10,2,Not satisfied with the purchase.
+R00421,P0058,2025-10-02,1,"Poor quality, do not buy."
+R00422,P0017,2025-06-27,3,"Average quality, could be better."
+R00423,P0007,2024-12-09,4,Customer service was helpful.
+R00424,P0046,2025-09-10,1,Exceeded my expectations!
+R00425,P0013,2025-06-17,2,"Average quality, could be better."
+R00426,P0040,2025-07-11,3,"Excellent product, highly recommend!"
+R00427,P0042,2025-09-03,2,Would buy again.
+R00428,P0009,2025-07-20,2,"Poor quality, do not buy."
+R00429,P0050,2024-12-09,3,Good value for money.
+R00430,P0027,2024-12-31,2,"Average quality, could be better."
+R00431,P0066,2025-03-03,3,"Excellent product, highly recommend!"
+R00432,P0005,2025-06-12,1,Customer service was helpful.
+R00433,P0029,2024-12-12,3,Item arrived damaged.
+R00434,P0037,2025-06-24,3,Good value for money.
+R00435,P0038,2025-04-21,4,Item arrived damaged.
+R00436,P0083,2025-05-17,3,Customer service was helpful.
+R00437,P0008,2025-04-09,3,"Excellent product, highly recommend!"
+R00438,P0065,2025-01-10,1,Exceeded my expectations!
+R00439,P0086,2025-08-02,4,Item arrived damaged.
+R00440,P0017,2025-06-22,5,Good value for money.
+R00441,P0071,2025-01-10,1,Not satisfied with the purchase.
+R00442,P0089,2025-08-20,1,Fast delivery and works perfectly.
+R00443,P0045,2025-09-18,5,"Average quality, could be better."
+R00444,P0004,2025-03-18,3,Exceeded my expectations!
+R00445,P0036,2025-08-29,2,Item arrived damaged.
+R00446,P0070,2025-01-21,4,Would buy again.
+R00447,P0031,2025-01-19,2,"Average quality, could be better."
+R00448,P0019,2025-01-04,5,Not satisfied with the purchase.
+R00449,P0061,2025-08-11,1,Customer service was helpful.
+R00450,P0054,2025-04-25,1,Fast delivery and works perfectly.
+R00451,P0039,2025-08-14,4,"Excellent product, highly recommend!"
+R00452,P0091,2025-07-11,1,Not satisfied with the purchase.
+R00453,P0074,2025-03-28,1,Not satisfied with the purchase.
+R00454,P0090,2025-06-06,4,Customer service was helpful.
+R00455,P0019,2025-01-15,4,"Poor quality, do not buy."
+R00456,P0039,2025-03-09,5,Customer service was helpful.
+R00457,P0067,2024-11-06,1,"Poor quality, do not buy."
+R00458,P0045,2025-09-12,1,"Poor quality, do not buy."
+R00459,P0013,2025-09-02,5,Exceeded my expectations!
+R00460,P0092,2024-11-23,3,Exceeded my expectations!
+R00461,P0058,2025-04-20,3,Good value for money.
+R00462,P0020,2025-03-20,3,Item arrived damaged.
+R00463,P0092,2025-07-10,5,Item arrived damaged.
+R00464,P0072,2025-06-02,1,"Excellent product, highly recommend!"
+R00465,P0061,2024-11-05,5,Item arrived damaged.
+R00466,P0039,2025-06-13,5,Exceeded my expectations!
+R00467,P0001,2024-12-21,3,Good value for money.
+R00468,P0003,2024-12-26,2,Good value for money.
+R00469,P0077,2025-03-20,1,"Poor quality, do not buy."
+R00470,P0092,2025-05-14,3,Customer service was helpful.
+R00471,P0062,2025-04-22,2,"Excellent product, highly recommend!"
+R00472,P0063,2025-06-11,2,"Poor quality, do not buy."
+R00473,P0025,2025-04-04,4,Customer service was helpful.
+R00474,P0056,2025-07-27,1,Item arrived damaged.
+R00475,P0033,2025-10-05,2,"Poor quality, do not buy."
+R00476,P0038,2025-08-30,3,"Average quality, could be better."
+R00477,P0006,2025-02-03,4,Item arrived damaged.
+R00478,P0058,2025-07-06,1,Customer service was helpful.
+R00479,P0044,2025-07-26,5,"Excellent product, highly recommend!"
+R00480,P0045,2025-04-07,3,Customer service was helpful.
+R00481,P0032,2024-11-09,2,"Poor quality, do not buy."
+R00482,P0045,2025-07-08,2,"Poor quality, do not buy."
+R00483,P0061,2025-08-12,3,Not satisfied with the purchase.
+R00484,P0047,2025-07-24,2,"Excellent product, highly recommend!"
+R00485,P0021,2025-01-22,4,Would buy again.
+R00486,P0080,2025-01-30,1,Item arrived damaged.
+R00487,P0085,2025-09-18,4,Good value for money.
+R00488,P0075,2025-02-13,2,"Excellent product, highly recommend!"
+R00489,P0036,2025-07-29,5,Good value for money.
+R00490,P0099,2025-08-02,1,"Excellent product, highly recommend!"
+R00491,P0019,2025-10-05,1,"Excellent product, highly recommend!"
+R00492,P0020,2025-06-26,3,Customer service was helpful.
+R00493,P0057,2025-02-25,3,"Excellent product, highly recommend!"
+R00494,P0018,2024-12-05,5,Not satisfied with the purchase.
+R00495,P0047,2025-02-01,1,Would buy again.
+R00496,P0049,2024-11-02,5,"Poor quality, do not buy."
+R00497,P0014,2025-06-04,3,Fast delivery and works perfectly.
+R00498,P0015,2025-06-29,3,Good value for money.
+R00499,P0031,2025-05-29,1,"Poor quality, do not buy."
+R00500,P0001,2025-02-24,4,Fast delivery and works perfectly.
